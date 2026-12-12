@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+<radialGradient id="bg" cx="50%" cy="38%" r="80%"><stop offset="0" stop-color="#3b3322"/><stop offset=".55" stop-color="#1d1d20"/><stop offset="1" stop-color="#0d0d0e"/></radialGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset=".35" stop-color="#fff" stop-opacity=".14"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset=".5" stop-color="#b9bcc0"/><stop offset="1" stop-color="#7d8186"/></linearGradient>
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<ellipse cx="300" cy="505" rx="190" ry="24" fill="#000" opacity=".4"/>
+
+<path d="M165 215 L435 215 L412 480 Q300 498 188 480 Z" fill="#e9eef4"/>
+<path d="M165 215 L435 215 L412 480 Q300 498 188 480 Z" fill="url(#shade)"/>
+<rect x="152" y="190" width="296" height="34" rx="12" fill="#e9eef4"/>
+<rect x="152" y="190" width="296" height="34" rx="12" fill="url(#shade)"/>
+<path d="M170 196 Q300 40 430 196" fill="none" stroke="#c9c9c9" stroke-width="7" stroke-linecap="round"/>
+
+<rect x="190" y="262" width="220" height="150" rx="10" fill="#fff"/>
+<rect x="190" y="262" width="220" height="30" rx="10" fill="#3b82c4"/><rect x="190" y="280" width="220" height="12" fill="#3b82c4"/>
+<text x="300" y="346" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="30" fill="#111">АКРИЛОВАЯ</text>
+<text x="300" y="376" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#555">шпаклёвка</text>
+<rect x="272" y="388" width="56" height="4" rx="2" fill="#3b82c4"/>
+<rect x="0" y="566" width="600" height="34" fill="#000" opacity=".4"/>
+<text x="300" y="589" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="5" fill="#d4af37">EVROSTYL KG</text>
+</svg>

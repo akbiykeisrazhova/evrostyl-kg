@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+<radialGradient id="bg" cx="50%" cy="38%" r="80%"><stop offset="0" stop-color="#3b3322"/><stop offset=".55" stop-color="#1d1d20"/><stop offset="1" stop-color="#0d0d0e"/></radialGradient>
+<linearGradient id="shade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset=".35" stop-color="#fff" stop-opacity=".14"/><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f4f4"/><stop offset=".5" stop-color="#b9bcc0"/><stop offset="1" stop-color="#7d8186"/></linearGradient>
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+<ellipse cx="300" cy="505" rx="190" ry="24" fill="#000" opacity=".4"/>
+<g transform="rotate(-18 300 300) translate(0 -70)">
+<rect x="40" y="200" width="520" height="26" rx="4" fill="url(#metal)"/>
+<rect x="40" y="213" width="520" height="3" fill="#6b6f74" opacity=".7"/>
+<rect x="40" y="200" width="520" height="5" fill="#fff" opacity=".6"/></g><g transform="rotate(-18 300 300) translate(0 -36)">
+<rect x="40" y="200" width="520" height="26" rx="4" fill="url(#metal)"/>
+<rect x="40" y="213" width="520" height="3" fill="#6b6f74" opacity=".7"/>
+<rect x="40" y="200" width="520" height="5" fill="#fff" opacity=".6"/></g><g transform="rotate(-18 300 300) translate(0 -2)">
+<rect x="40" y="200" width="520" height="26" rx="4" fill="url(#metal)"/>
+<rect x="40" y="213" width="520" height="3" fill="#6b6f74" opacity=".7"/>
+<rect x="40" y="200" width="520" height="5" fill="#fff" opacity=".6"/></g><g transform="rotate(-18 300 300) translate(0 32)">
+<rect x="40" y="200" width="520" height="26" rx="4" fill="url(#metal)"/>
+<rect x="40" y="213" width="520" height="3" fill="#6b6f74" opacity=".7"/>
+<rect x="40" y="200" width="520" height="5" fill="#fff" opacity=".6"/></g><g transform="rotate(-18 300 300) translate(0 66)">
+<rect x="40" y="200" width="520" height="26" rx="4" fill="url(#metal)"/>
+<rect x="40" y="213" width="520" height="3" fill="#6b6f74" opacity=".7"/>
+<rect x="40" y="200" width="520" height="5" fill="#fff" opacity=".6"/></g>
+<rect x="0" y="566" width="600" height="34" fill="#000" opacity=".4"/>
+<text x="300" y="589" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="5" fill="#d4af37">EVROSTYL KG</text>
+</svg>
